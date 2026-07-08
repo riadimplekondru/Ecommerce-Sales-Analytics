@@ -1,0 +1,69 @@
+# Ecommerce-Sales-Analytics
+End-to-end business analytics project using SQL, Python, Excel, and dashboard development.
+# E-Commerce Sales & Customer Analytics
+
+## Overview
+
+This project analyzes e-commerce sales data to understand customer behaviour, sales performance, and revenue trends.
+
+The project follows a complete analytics workflow, including SQL analysis, Python-based exploratory data analysis (EDA), and dashboard creation to generate business insights.
+
+---
+
+## Business Problem
+
+Businesses generate large amounts of sales data every day. The objective of this project was to identify sales trends, customer behaviour, and product performance to support better business decisions.
+
+---
+
+## Tools Used
+
+* SQL
+* Python
+* Microsoft Excel
+* Data Visualization
+* Dashboard Development
+
+---
+
+## Project Workflow
+
+* Data Cleaning
+* SQL Analysis
+* Exploratory Data Analysis (EDA)
+* Dashboard Creation
+* Business Insights
+
+---
+
+## Key Analysis
+
+* Revenue Analysis
+* Product Performance
+* Customer Segmentation
+* Sales Trends
+* Business KPIs
+
+---
+
+## Business Insights
+
+* Identified high-performing products based on sales.
+* Compared customer purchasing behaviour across different segments.
+* Analyzed revenue trends to understand overall business performance.
+* Visualized KPIs using an interactive dashboard.
+
+---
+
+## Repository Contents
+
+* Python Notebook
+* SQL Query Screenshots
+* Dashboard Screenshots
+* Python Visualizations
+
+---
+
+## Skills Demonstrated
+
+SQL • Python • Data Cleaning • Exploratory Data Analysis • Dashboard Development • Business Analytics • Data Visualization
